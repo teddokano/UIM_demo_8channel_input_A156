@@ -1,0 +1,150 @@
+{
+   "widgets": [
+      {
+         "type": "chart",
+         "gridPos": {
+            "h": 6,
+            "w": 6,
+            "x": 0,
+            "y": 0
+         },
+         "series": [
+            {
+               "name": "ch2",
+               "sourceNames": [
+                  "ch2"
+               ],
+               "formula": "",
+               "options": {
+                  "_serie": "ch2",
+                  "_id": "data-serie-9",
+                  "stroke": "rgba(46,204,113,1)",
+                  "fill": "rgba(46,204,113,0.1)"
+               },
+               "type": "number"
+            },
+            {
+               "name": "ch0",
+               "sourceNames": [
+                  "ch0"
+               ],
+               "formula": "",
+               "options": {
+                  "_serie": "ch0",
+                  "_id": "data-serie-17",
+                  "stroke": "rgba(52,152,219,1)",
+                  "fill": "rgba(52,152,219,0.1)"
+               },
+               "type": "number"
+            },
+            {
+               "name": "ch1",
+               "sourceNames": [
+                  "ch1"
+               ],
+               "formula": "",
+               "options": {
+                  "_serie": "ch1",
+                  "_id": "data-serie-18",
+                  "stroke": "rgba(231,76,60,1)",
+                  "fill": "rgba(231,76,60,0.1)"
+               },
+               "type": "number"
+            }
+         ]
+      },
+      {
+         "type": "chart",
+         "gridPos": {
+            "h": 6,
+            "w": 6,
+            "x": 0,
+            "y": 0
+         },
+         "series": [
+            {
+               "name": "ch3",
+               "sourceNames": [
+                  "ch3"
+               ],
+               "formula": "",
+               "options": {
+                  "_serie": "ch3",
+                  "_id": "data-serie-10",
+                  "stroke": "rgba(231,76,60,1)",
+                  "fill": "rgba(231,76,60,0.1)"
+               },
+               "type": "number"
+            },
+            {
+               "name": "ch4",
+               "sourceNames": [
+                  "ch4"
+               ],
+               "formula": "",
+               "options": {
+                  "_serie": "ch4",
+                  "_id": "data-serie-11",
+                  "stroke": "rgba(52,152,219,1)",
+                  "fill": "rgba(52,152,219,0.1)"
+               },
+               "type": "number"
+            },
+            {
+               "name": "ch5",
+               "sourceNames": [
+                  "ch5"
+               ],
+               "formula": "",
+               "options": {
+                  "_serie": "ch5",
+                  "_id": "data-serie-12",
+                  "stroke": "rgba(46,204,113,1)",
+                  "fill": "rgba(46,204,113,0.1)"
+               },
+               "type": "number"
+            }
+         ]
+      },
+      {
+         "type": "chart",
+         "gridPos": {
+            "h": 6,
+            "w": 6,
+            "x": 0,
+            "y": 0
+         },
+         "series": [
+            {
+               "name": "ch6",
+               "sourceNames": [
+                  "ch6"
+               ],
+               "formula": "",
+               "options": {
+                  "_serie": "ch6",
+                  "_id": "data-serie-13",
+                  "stroke": "rgba(231,76,60,1)",
+                  "fill": "rgba(231,76,60,0.1)"
+               },
+               "type": "number"
+            },
+            {
+               "name": "ch7",
+               "sourceNames": [
+                  "ch7"
+               ],
+               "formula": "",
+               "options": {
+                  "_serie": "ch7",
+                  "_id": "data-serie-14",
+                  "stroke": "rgba(52,152,219,1)",
+                  "fill": "rgba(52,152,219,0.1)"
+               },
+               "type": "number"
+            }
+         ]
+      }
+   ],
+   "viewDuration": "5"
+}
