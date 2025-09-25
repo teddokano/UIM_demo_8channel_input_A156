@@ -6,7 +6,7 @@
  * Generated linker script file for MCXA156
  * Created from linkscript.ldt by FMCreateLinkLibraries
  * Using Freemarker v2.3.30
- * MCUXpresso IDE v25.6 [Build 136] [2025-06-27] on 2025/09/20 15:07:26
+ * MCUXpresso IDE v25.6 [Build 136] [2025-06-27] on 2025/09/24 10:32:38
  */
 
 INCLUDE "UIM_8_channel_input_A156_Debug_library.ld"

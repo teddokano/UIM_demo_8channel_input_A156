@@ -6,7 +6,7 @@
  * Generated linker script file for MCXN236
  * Created from linkscript.ldt by FMCreateLinkLibraries
  * Using Freemarker v2.3.30
- * MCUXpresso IDE v25.6 [Build 136] [2025-06-27] on 2025/09/20 15:07:35
+ * MCUXpresso IDE v25.6 [Build 136] [2025-06-27] on 2025/09/24 10:28:16
  */
 
 INCLUDE "eight_channels_SG_FRDM_MCXN236_Debug_library.ld"
